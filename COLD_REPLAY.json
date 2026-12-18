@@ -1,0 +1,64 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 8.384,
+      "inputs_sha256": "f26c357365c27883b0043376b1e06553208d10fafc69d496f565f255156837b9",
+      "output_sha256": {
+        "replay/all_spectra.csv": "8c0e3195e399918c151669c9623b2fd6e645dcf72f01ad5380b2c23467e9c4f4",
+        "replay/contrast.png": "12932a281f8ff13beb2506e3ce4ebc92dc2d7e20ea0d739580cefd6fe3c9c1e7",
+        "replay/contrasts.csv": "17997a4c2b336158f412f90ce06b99eab6ac7d305494d4e6fbfcfa36a28c0a05",
+        "replay/gaia_fields.csv": "3af09eb1b93e3b5450f02c3ee6f6841c62e59a76acc9b0f491d579ce722b0c4b",
+        "replay/profiles.png": "8e75afe539d8ce3847cbd3bd1daf9383cb3ef145ed638aee3100917f52c4507d",
+        "replay/results.json": "bf2cf201b984cbb1c7cd859b308292a443a99be291b4f93c83f84675f36d69c5",
+        "replay/same_contrasts.csv": "cc6dbc4d253faf409d2e420141d9cbe80ac33a43de46ad6766dffd0198cfdd2c",
+        "replay/same_spectra.csv": "ed69ffa82d11b09d3e55f1a6d1f2672472685a656dca50d3e92d4b48c549fda4",
+        "replay/sensitivity.csv": "42253fe83101b96b771c6fce6fc9e16e38faf82186617e78eebbdefb5509b9f0",
+        "replay/signed_injection.csv": "992cdf9087acff951e415282455868c8582a6ff58885d474b896c68cbec48fa2"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "OK 134 hashed inputs, 43 matched pairs, mean 2.98637 +/- 0.86068 A 7 of 9999 sign nulls",
+      "tag": "a",
+      "utc": "2026-12-18T02:07:17Z",
+      "verifier_sha256": "20a950e3df46b11732e05fac2a02c89cf1dfe8377b3e093a18321df962d7eb68"
+    },
+    {
+      "elapsed": 8.468,
+      "inputs_sha256": "f26c357365c27883b0043376b1e06553208d10fafc69d496f565f255156837b9",
+      "output_sha256": {
+        "replay/all_spectra.csv": "8c0e3195e399918c151669c9623b2fd6e645dcf72f01ad5380b2c23467e9c4f4",
+        "replay/contrast.png": "12932a281f8ff13beb2506e3ce4ebc92dc2d7e20ea0d739580cefd6fe3c9c1e7",
+        "replay/contrasts.csv": "17997a4c2b336158f412f90ce06b99eab6ac7d305494d4e6fbfcfa36a28c0a05",
+        "replay/gaia_fields.csv": "3af09eb1b93e3b5450f02c3ee6f6841c62e59a76acc9b0f491d579ce722b0c4b",
+        "replay/profiles.png": "8e75afe539d8ce3847cbd3bd1daf9383cb3ef145ed638aee3100917f52c4507d",
+        "replay/results.json": "bf2cf201b984cbb1c7cd859b308292a443a99be291b4f93c83f84675f36d69c5",
+        "replay/same_contrasts.csv": "cc6dbc4d253faf409d2e420141d9cbe80ac33a43de46ad6766dffd0198cfdd2c",
+        "replay/same_spectra.csv": "ed69ffa82d11b09d3e55f1a6d1f2672472685a656dca50d3e92d4b48c549fda4",
+        "replay/sensitivity.csv": "42253fe83101b96b771c6fce6fc9e16e38faf82186617e78eebbdefb5509b9f0",
+        "replay/signed_injection.csv": "992cdf9087acff951e415282455868c8582a6ff58885d474b896c68cbec48fa2"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "OK 134 hashed inputs, 43 matched pairs, mean 2.98637 +/- 0.86068 A 7 of 9999 sign nulls",
+      "tag": "b",
+      "utc": "2026-12-18T02:07:26Z",
+      "verifier_sha256": "20a950e3df46b11732e05fac2a02c89cf1dfe8377b3e093a18321df962d7eb68"
+    }
+  ],
+  "start": "2026-12-18T02:07:08Z"
+}

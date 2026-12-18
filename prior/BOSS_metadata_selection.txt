@@ -1,0 +1,36 @@
+def boss():
+ out=[]
+ members=np.array(names().source_id,dtype='i8')
+ _,h,b=header(path);dtype=dtypes(h); stride=dtype.itemsize
+ total=h['NAXIS2']
+ with gzip.open(path,'rb')as a:
+  a.seek(b)
+  for i in range(0,total,11500):
+   n=min(total-i,11500)
+   x=np.frombuffer(a.read(stride*n),dtype=dtype)
+   sel=(x['snr']>25)&(x['sdss_id']>0)&(x['mjd']<60600)&np.isin(x['gaia_dr3_source_id'],members)
+   if sel.any():
+    z=x[sel]
+    def val(v):return np.char.strip(np.char.decode(v,'ascii','replace'))if v.dtype.kind=='S'else v.astype(v.dtype.newbyteorder('='))
+    tab=pd.DataFrame({c:val(z[c])for c in cols if not c.startswith(('eqw','detection'))})
+    tab['row']=np.nonzero(sel)[0]+i
+    out.append(tab)
+ y=pd.concat(out,ignore_index=True).rename(columns={'gaia_dr3_source_id':'source_id'})
+ y['source_id']=y.source_id.astype(str)
+ y.to_csv(base/'oboss.csv',index=False)
+ print('BOSS',len(y),y.source_id.nunique(),y.snr.median())
+ return y
+
+from ah_archive import *
+def dtypes(h):
+ layouts=[]
+ for i in range(1,h['TFIELDS']+1):
+  name=h[f'TTYPE{i}'];form=h[f'TFORM{i}'];n=int(form[:-1]or'1')
+  typ={'A':f'S{n}','K':'>i8','J':'>i4','E':'>f4','L':'u1','B':'u1'}[form[-1]]
+  layouts.append((name,typ) if n==1 or form.endswith('A')else(name,typ,n))
+ dt=np.dtype(layouts)
+ assert dt.itemsize==h['NAXIS1']
+ return dt
+cols='sdss_id gaia_dr3_source_id ra dec l b g_mag bp_mag rp_mag j_mag k_mag w1_mag w2_mag plx e_plx pmra pmde r_med_geo r_med_photogeo ebv zgr_teff zgr_logg n_boss_visits mjd telescope spec_file fieldid run2d snr zwarning_flags xcsao_teff xcsao_logg xcsao_v_rad xcsao_e_v_rad'.split()
+lines='h_alpha h_beta h_gamma pa_7 he_i_6678 he_i_5875 he_ii_4685 n_ii_6583 s_ii_6716 fe_ii_5169 ca_ii_8542 o_iii_5006 o_i_6300'.split()
+cols+=[a+b for a in ['eqw_','detection_stat_']for b in lines]

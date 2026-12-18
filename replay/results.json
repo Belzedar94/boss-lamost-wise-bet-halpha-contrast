@@ -1,0 +1,295 @@
+{
+  "NSS": 7,
+  "by_survey": {
+    "boss": {
+      "mean": 4.21145584861845,
+      "median": 5.233528476748114,
+      "n": 7,
+      "positive": 6,
+      "se": 1.6910353047770712
+    },
+    "lrs": {
+      "mean": 3.1727026184546316,
+      "median": 5.5036836748522395,
+      "n": 9,
+      "positive": 7,
+      "se": 2.449481482779617
+    },
+    "mrs": {
+      "mean": 2.606646815288453,
+      "median": 2.927048106900767,
+      "n": 27,
+      "positive": 18,
+      "se": 1.0480126359921031
+    }
+  },
+  "controls": {
+    "after": 3.9731940128730985,
+    "first_null": -1.0268059871269024,
+    "hits": 7,
+    "injected": 5.0,
+    "null_sd": 0.961045163819194,
+    "observed": 2.986371593469978,
+    "p_plus_one": 0.0008,
+    "permutations": 9999,
+    "recovered": 5.000000000000001
+  },
+  "distinct_files": 97,
+  "dr4_max_sep": 0.03606250908191958,
+  "dropped_pairs": [
+    3
+  ],
+  "index": {
+    "boss": {
+      "bracket": 173,
+      "index_rows": 935,
+      "matched_pairs": 8,
+      "stars": 431
+    },
+    "lrs": {
+      "bracket": 234,
+      "index_rows": 284,
+      "matched_pairs": 9,
+      "stars": 180
+    },
+    "mrs": {
+      "bracket": 703,
+      "index_rows": 2772,
+      "matched_pairs": 27,
+      "stars": 264
+    }
+  },
+  "inputs": 134,
+  "matched": 44,
+  "no_fiber_offset": {
+    "mean": 3.1725669130310843,
+    "median": 3.211109992814044,
+    "n": 41,
+    "positive": 30,
+    "se": 0.8911989170874134
+  },
+  "primary": {
+    "mean": 2.986371593469978,
+    "median": 3.184839861347425,
+    "n": 43,
+    "positive": 31,
+    "se": 0.8606829011556918
+  },
+  "reidentified_DR4": 3,
+  "repeat": {
+    "mean": 1.788013192584173,
+    "median": 0.5530225359015943,
+    "n": 6,
+    "positive": 4,
+    "se": 3.1832405743280066
+  },
+  "repeat_close": {
+    "mean": 1.4541991401156644,
+    "median": 0.08226717599886811,
+    "n": 4,
+    "positive": 2,
+    "se": 4.976451470446532
+  },
+  "sensitivity": [
+    {
+      "median": 3.184839861347,
+      "n": 43,
+      "positive": 31.0,
+      "se": 0.860682901156,
+      "test": "all",
+      "value": 2.98637159347
+    },
+    {
+      "median": 2.340761062449,
+      "n": 36,
+      "positive": 25.0,
+      "se": 0.992916432598,
+      "test": "noNSS",
+      "value": 2.846101496845
+    },
+    {
+      "median": 2.927048106901,
+      "n": 39,
+      "positive": 28.0,
+      "se": 0.897120785557,
+      "test": "unblended",
+      "value": 2.74013032285
+    },
+    {
+      "median": 1.706322352379,
+      "n": 24,
+      "positive": 17.0,
+      "se": 1.158330983667,
+      "test": "isolated",
+      "value": 2.188864701431
+    },
+    {
+      "median": 3.184839861347,
+      "n": 43,
+      "positive": 31.0,
+      "se": 0.860682901156,
+      "test": "noNeb",
+      "value": 2.98637159347
+    },
+    {
+      "median": 0.116666725889,
+      "n": 12,
+      "positive": 6.0,
+      "se": 1.734201426615,
+      "test": "near",
+      "value": 1.503975802111
+    },
+    {
+      "median": 3.211109992814,
+      "n": 29,
+      "positive": 22.0,
+      "se": 1.052063263472,
+      "test": "narrow",
+      "value": 3.077179410571
+    },
+    {
+      "median": -0.081562715875,
+      "n": 43,
+      "positive": 14.0,
+      "se": 0.045175736756,
+      "test": "dside",
+      "value": -0.111736583344
+    },
+    {
+      "median": 1.942388068058,
+      "n": 43,
+      "positive": 33.0,
+      "se": 0.630563585625,
+      "test": "dcore",
+      "value": 2.172125740657
+    },
+    {
+      "median": 0.904296055009,
+      "n": 43,
+      "positive": 30.0,
+      "se": 0.333513655351,
+      "test": "dwing",
+      "value": 0.814245852813
+    },
+    {
+      "median": 1.551222517236,
+      "n": 43,
+      "positive": 32.0,
+      "se": 0.526471379242,
+      "test": "dcoreless",
+      "value": 1.652822179883
+    },
+    {
+      "median": 0.019577719534,
+      "n": 43,
+      "positive": 22.0,
+      "se": 0.012351839457,
+      "test": "dircolor",
+      "value": 0.018132108852
+    },
+    {
+      "median": -0.022598201172,
+      "n": 43,
+      "positive": 14.0,
+      "se": 0.007094205868,
+      "test": "dE",
+      "value": -0.017827817605
+    },
+    {
+      "median": 0.016204678429,
+      "n": 43,
+      "positive": 27.0,
+      "se": 0.012609887208,
+      "test": "dW2",
+      "value": 0.022134011247
+    },
+    {
+      "median": 1677.24,
+      "n": 32,
+      "positive": 17.0,
+      "se": 973.634189568411,
+      "test": "dteff_esphs",
+      "value": 1265.590703125
+    },
+    {
+      "median": -0.0087301,
+      "n": 32,
+      "positive": 16.0,
+      "se": 0.091490239036,
+      "test": "dlogg_esphs",
+      "value": -0.072894290625
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 1.150590944774,
+      "test": "adjust dE,devent,dcolor",
+      "value": 2.695982908132
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 1.076811234831,
+      "test": "adjust dE,devent,dcolor,damp",
+      "value": 2.372008359302
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 0.979306995933,
+      "test": "adjust dE,devent,dcolor,dW2",
+      "value": 1.469481764133
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 0.649437800295,
+      "test": "adjust dircolor",
+      "value": 2.121957727775
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 0.724887078209,
+      "test": "adjust dE,dircolor",
+      "value": 2.058673205939
+    },
+    {
+      "median": null,
+      "n": 32,
+      "positive": null,
+      "se": 1.021042154656,
+      "test": "adjust dteff_esphs,dlogg_esphs,dE",
+      "value": 1.944711419035
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 0.872432400351,
+      "test": "adjust dfluxE",
+      "value": 2.936488299522
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 1.394772851646,
+      "test": "adjust dmidE",
+      "value": 2.961098833651
+    },
+    {
+      "median": null,
+      "n": 43,
+      "positive": null,
+      "se": 1.263503371088,
+      "test": "adjust dlateE",
+      "value": 2.656749168072
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "mode": "zen",
+    "query": "(\"Be stars\" OR \"Be star\" OR \"decretion disk\") AND (WISE OR NEOWISE OR \"mid-infrared\" OR \"infrared excess\")",
+    "hits": [
+      [
+        "https://zenodo.org/records/7131058",
+        "A polarimetric census of Be X-Ray Binaries with FAPOL@NOT"
+      ],
+      [
+        "https://zenodo.org/records/4659014",
+        "Disks and winds around hot stars: new insights from multi-wavelength spectroscopy and interferometry"
+      ]
+    ],
+    "total": 2,
+    "utc": "2026-12-18T02:00:55Z"
+  },
+  {
+    "mode": "zen",
+    "query": "(\"Be stars\" OR \"decretion disc\" OR \"Be transition\") AND (\"hysteresis\" OR \"spectroscopic\" OR \"H-alpha\" OR \"Halpha\" OR \"equivalent width\")",
+    "hits": [
+      [
+        "https://zenodo.org/records/6821126",
+        "Search for \"Extreme\" Herbig Be stars using Gaia DR3"
+      ],
+      [
+        "https://zenodo.org/records/4567449",
+        "Spectroscopic analysis of accretion/ejection signatures in the Herbig Ae/Be stars"
+      ],
+      [
+        "https://zenodo.org/records/4992924",
+        "Some inexplicable phenomena in circumstellar envelopes of Herbig Ae/Be stars"
+      ],
+      [
+        "https://zenodo.org/records/23808620",
+        "BESS-Bench v1.0: Be-star H-alpha spectra from the BeSS database for spectral representation learning and forecasting"
+      ],
+      [
+        "https://zenodo.org/records/4673798",
+        "Visible and near-infrared spectro-interferometric analysis of the edge-on Be star o Aquarii"
+      ],
+      [
+        "https://zenodo.org/records/3237084",
+        "New catalogue of intermediate mass Pre-Main Sequence objects in Gaia DR2 using Machine Learning"
+      ],
+      [
+        "https://zenodo.org/records/4659014",
+        "Disks and winds around hot stars: new insights from multi-wavelength spectroscopy and interferometry"
+      ],
+      [
+        "https://zenodo.org/records/57995",
+        "Spectroscopic signatures of magnetospheric accretion in Herbig Ae/Be stars"
+      ],
+      [
+        "https://zenodo.org/records/5525510",
+        "On the binary origin of Be stars and the nature of exotic Be binary systems"
+      ],
+      [
+        "https://zenodo.org/records/5571776",
+        "High Resolution Spectroscopic Survey of a Large Population of Herbig Ae/Be Stars with HARPS/GIANO"
+      ],
+      [
+        "https://zenodo.org/records/5542911",
+        "Massive overcontact binaries as progenitors of magnetic massive stars"
+      ],
+      [
+        "https://zenodo.org/records/7068439",
+        "The NAROO program"
+      ],
+      [
+        "https://zenodo.org/records/8346149",
+        "MUSE's look at the binary population content of massive clusters"
+      ],
+      [
+        "https://zenodo.org/records/49238",
+        "The Cataclysmic Variables from the Palomar-Green Survey"
+      ],
+      [
+        "https://zenodo.org/records/18130117",
+        "A new online spectral database for variable cassical Be stars using the 1-m CZT facility at Kavalur"
+      ],
+      [
+        "https://zenodo.org/records/19627698",
+        "HERB\u0130G AE/BE ULDUZLARINDA AKKRES\u0130YA"
+      ],
+      [
+        "https://zenodo.org/records/25163734",
+        "Gaia's Astrometry Limits the Companion of MWC 656"
+      ],
+      [
+        "https://zenodo.org/records/14343337",
+        "Short-term variations in Be stars observed by the <scp>CoRoT</scp> and K<scp>epler</scp> space missions"
+      ],
+      [
+        "https://zenodo.org/records/25163697",
+        "RX J2030.5+4751's 46-Day Gaia Signal Is Spurious"
+      ],
+      [
+        "https://zenodo.org/records/13210212",
+        "Interferometric program on the multiplicity of Be stars: new detections & orbits of stripped subdwarf companions"
+      ],
+      [
+        "https://zenodo.org/records/25017539",
+        "Contamination of Gaia DR4 nss_masses companion masses above 2 solar masses: emission-line SB1 artefacts, pulsators, negative flux ratios and candidate dark companions (AS-017)"
+      ],
+      [
+        "https://zenodo.org/records/25163303",
+        "Gaia Constrains the Compact Companion of HD 259440"
+      ]
+    ],
+    "total": 22,
+    "utc": "2026-12-18T02:00:56Z"
+  },
+  {
+    "mode": "zen",
+    "query": "(\"BeT catalogue\" OR \"Be transition stars\" OR \"SDSS-V\" AND \"Be stars\" OR \"10.12149/101801\")",
+    "hits": [],
+    "total": 0,
+    "utc": "2026-12-18T02:00:56Z"
+  }
+]
